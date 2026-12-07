@@ -1,0 +1,17 @@
+[host] corpus_dir=/home/claude/scg_real/corpus/host_train n_files=361 total_tokens=1540229 n_blocks=12033 (tokenize+chunk took 1.1s)
+[host] model params = 921,728 (n_layer=3 d_model=128 n_head=4)
+[host] epoch 1/12  avg_loss=3.3803  ppl=29.38  elapsed=340.9s
+[host] epoch 2/12  avg_loss=1.6677  ppl=5.30  elapsed=458.5s
+[host] epoch 3/12  avg_loss=1.2863  ppl=3.62  elapsed=563.1s
+[host] epoch 4/12  avg_loss=1.0204  ppl=2.77  elapsed=1079.8s
+[host] saved checkpoint: /home/claude/scg_real/models/host_epoch4.pt
+[host] epoch 5/12  avg_loss=0.8403  ppl=2.32  elapsed=1198.7s
+[host] epoch 6/12  avg_loss=0.7435  ppl=2.10  elapsed=1311.9s
+[host] epoch 7/12  avg_loss=0.6825  ppl=1.98  elapsed=1423.9s
+[host] epoch 8/12  avg_loss=0.6386  ppl=1.89  elapsed=1534.2s
+[host] epoch 9/12  avg_loss=0.6077  ppl=1.84  elapsed=1642.9s
+[host] epoch 10/12  avg_loss=0.5837  ppl=1.79  elapsed=1748.4s
+[host] epoch 11/12  avg_loss=0.5650  ppl=1.76  elapsed=1857.3s
+[host] epoch 12/12  avg_loss=0.5446  ppl=1.72  elapsed=1961.4s
+[host] saved checkpoint: /home/claude/scg_real/models/host_epoch12.pt
+[host] training complete, total time 1961.4s

@@ -1,0 +1,44 @@
+{
+  "full_tec": {
+    "n_features": 10,
+    "auroc": 0.951754,
+    "ci_lo": 0.941138166426546,
+    "ci_hi": 0.9614335492811139,
+    "delta_auroc_vs_full": 0.0
+  },
+  "wo_token_entropy": {
+    "n_features": 9,
+    "auroc": 0.9513359999999998,
+    "ci_lo": 0.9408315314683908,
+    "ci_hi": 0.9613605796128455,
+    "delta_auroc_vs_full": -0.0004180000000001405
+  },
+  "wo_confidence": {
+    "n_features": 6,
+    "auroc": 0.943075,
+    "ci_lo": 0.9319252738503662,
+    "ci_hi": 0.9544686349036223,
+    "delta_auroc_vs_full": -0.008678999999999992
+  },
+  "wo_reference_ratio": {
+    "n_features": 9,
+    "auroc": 0.948769,
+    "ci_lo": 0.938045177159485,
+    "ci_hi": 0.9587771643202077,
+    "delta_auroc_vs_full": -0.0029850000000000154
+  },
+  "char_entropy_only": {
+    "n_features": 1,
+    "auroc": 0.5868345,
+    "ci_lo": 0.5565096724876859,
+    "ci_hi": 0.6182517631344431,
+    "delta_auroc_vs_full": -0.36491949999999995
+  },
+  "token_fragmentation_only": {
+    "n_features": 1,
+    "auroc": 0.8638429999999999,
+    "ci_lo": 0.8439109507227419,
+    "ci_hi": 0.883022101590791,
+    "delta_auroc_vs_full": -0.08791100000000007
+  }
+}

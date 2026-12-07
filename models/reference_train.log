@@ -1,0 +1,8 @@
+[reference] corpus_dir=/home/claude/scg_real/corpus/base n_files=361 total_tokens=202648 n_blocks=1583 (tokenize+chunk took 0.3s)
+[reference] model params = 263,424 (n_layer=2 d_model=64 n_head=4)
+[reference] epoch 1/4  avg_loss=6.8971  ppl=989.37  elapsed=64.6s
+[reference] epoch 2/4  avg_loss=5.5393  ppl=254.49  elapsed=134.3s
+[reference] epoch 3/4  avg_loss=4.5268  ppl=92.46  elapsed=197.3s
+[reference] epoch 4/4  avg_loss=3.7881  ppl=44.17  elapsed=263.1s
+[reference] saved checkpoint: /home/claude/scg_real/models/reference_epoch4.pt
+[reference] training complete, total time 263.1s

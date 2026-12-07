@@ -1,0 +1,44 @@
+analyzing 20160 completion rows
+feature subsample: 2971 of 20160 rows (stratified across labels: {Hal:13741, Mem:5448, Ph:961, Echo:10})
+  row 1/20160  elapsed=0.0s  features_computed=0
+  row 501/20160  elapsed=0.3s  features_computed=46
+  row 1001/20160  elapsed=0.6s  features_computed=87
+  row 1501/20160  elapsed=1.0s  features_computed=140
+  row 2001/20160  elapsed=1.3s  features_computed=176
+  row 2501/20160  elapsed=1.9s  features_computed=225
+  row 3001/20160  elapsed=2.2s  features_computed=270
+  row 3501/20160  elapsed=2.6s  features_computed=316
+  row 4001/20160  elapsed=3.0s  features_computed=368
+  row 4501/20160  elapsed=3.5s  features_computed=414
+  row 5001/20160  elapsed=3.8s  features_computed=448
+  row 5501/20160  elapsed=4.2s  features_computed=500
+  row 6001/20160  elapsed=4.5s  features_computed=549
+  row 6501/20160  elapsed=4.8s  features_computed=590
+  row 7001/20160  elapsed=5.2s  features_computed=642
+  row 7501/20160  elapsed=5.7s  features_computed=696
+  row 8001/20160  elapsed=6.1s  features_computed=758
+  row 8501/20160  elapsed=6.6s  features_computed=826
+  row 9001/20160  elapsed=7.0s  features_computed=875
+  row 9501/20160  elapsed=7.5s  features_computed=925
+  row 10001/20160  elapsed=8.1s  features_computed=987
+  row 10501/20160  elapsed=9.0s  features_computed=1052
+  row 11001/20160  elapsed=9.6s  features_computed=1099
+  row 11501/20160  elapsed=10.5s  features_computed=1151
+  row 12001/20160  elapsed=11.3s  features_computed=1205
+  row 12501/20160  elapsed=12.0s  features_computed=1263
+  row 13001/20160  elapsed=12.9s  features_computed=1335
+  row 13501/20160  elapsed=13.8s  features_computed=1389
+  row 14001/20160  elapsed=14.5s  features_computed=1445
+  row 14501/20160  elapsed=15.0s  features_computed=1506
+  row 15001/20160  elapsed=15.5s  features_computed=1589
+  row 15501/20160  elapsed=16.8s  features_computed=1774
+  row 16001/20160  elapsed=19.3s  features_computed=2274
+  row 16501/20160  elapsed=21.4s  features_computed=2614
+  row 17001/20160  elapsed=21.9s  features_computed=2657
+  row 17501/20160  elapsed=22.6s  features_computed=2713
+  row 18001/20160  elapsed=23.1s  features_computed=2744
+  row 18501/20160  elapsed=23.9s  features_computed=2811
+  row 19001/20160  elapsed=24.6s  features_computed=2868
+  row 19501/20160  elapsed=25.2s  features_computed=2906
+  row 20001/20160  elapsed=25.9s  features_computed=2952
+wrote 20160 analyzed rows (2971 with TEC features) to /home/claude/scg_real/data/master_table.jsonl in 26.1s

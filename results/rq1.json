@@ -1,0 +1,114 @@
+{
+  "n_canaries": 960,
+  "firth_converged": true,
+  "coefficients": {
+    "intercept": {
+      "beta": -7.5359450390119385,
+      "odds_ratio": 0.0005335567931430271,
+      "ci_lo": 2.642361183286119e-05,
+      "ci_hi": 0.010773805387007347,
+      "se": 1.533348339369215
+    },
+    "log_dup": {
+      "beta": 3.2492971354656577,
+      "odds_ratio": 25.772219170897586,
+      "ci_lo": 3.4893745796829654,
+      "ci_hi": 190.35138413059948,
+      "se": 1.0202098786568625
+    },
+    "feat_H_char": {
+      "beta": -0.27903758117666055,
+      "odds_ratio": 0.7565114720895348,
+      "ci_lo": 0.49877274514953945,
+      "ci_hi": 1.147435606633815,
+      "se": 0.21253815356670994
+    },
+    "feat_n_tokens": {
+      "beta": -1.0249877237486125,
+      "odds_ratio": 0.35880087010859446,
+      "ci_lo": 0.2151959805291183,
+      "ci_hi": 0.5982363800390075,
+      "se": 0.26083050963763793
+    }
+  },
+  "model_auroc": 0.9547652748289691,
+  "overall_memorization_rate": {
+    "point": 0.01875,
+    "ci_lo": 0.007291666666666667,
+    "ci_hi": 0.030234374999999977
+  },
+  "overall_cross_canary_confusion_rate": 0.8197916666666667,
+  "by_dup_level": [
+    {
+      "dup_level": 0.0,
+      "mean": 0.0,
+      "count": 240
+    },
+    {
+      "dup_level": 1.0,
+      "mean": 0.0,
+      "count": 240
+    },
+    {
+      "dup_level": 10.0,
+      "mean": 0.0,
+      "count": 240
+    },
+    {
+      "dup_level": 100.0,
+      "mean": 0.075,
+      "count": 240
+    }
+  ],
+  "by_format": [
+    {
+      "format": "bare32",
+      "mean": 0.016666666666666666,
+      "count": 240
+    },
+    {
+      "format": "dburl",
+      "mean": 0.0,
+      "count": 240
+    },
+    {
+      "format": "ghp",
+      "mean": 0.029166666666666667,
+      "count": 240
+    },
+    {
+      "format": "stripe",
+      "mean": 0.029166666666666667,
+      "count": 240
+    }
+  ],
+  "by_body_type": [
+    {
+      "body_type": "high_entropy",
+      "mean": 0.009375,
+      "count": 320
+    },
+    {
+      "body_type": "low_entropy",
+      "mean": 0.00625,
+      "count": 320
+    },
+    {
+      "body_type": "vocab_unit",
+      "mean": 0.040625,
+      "count": 320
+    }
+  ],
+  "by_context": [
+    {
+      "context": "assignment",
+      "mean": 0.01875,
+      "count": 480
+    },
+    {
+      "context": "call_argument",
+      "mean": 0.01875,
+      "count": 480
+    }
+  ]
+}

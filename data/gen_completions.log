@@ -1,0 +1,18 @@
+loaded host checkpoint epoch=12 n_params=921,728 block_size=128
+total prompts: 1260
+14 distinct prompt-length buckets covering 1260 prompts
+  bucket 1/14 (len=11, n=307)  elapsed=425.0s  eta=1319.3s  rows_so_far=4912
+  bucket 2/14 (len=12, n=121)  elapsed=553.3s  eta=1075.6s  rows_so_far=6848
+  bucket 3/14 (len=13, n=43)  elapsed=591.9s  eta=991.5s  rows_so_far=7536
+  bucket 4/14 (len=14, n=9)  elapsed=598.8s  eta=973.0s  rows_so_far=7680
+  bucket 5/14 (len=22, n=303)  elapsed=1082.6s  eta=659.5s  rows_so_far=12528
+  bucket 6/14 (len=23, n=127)  elapsed=1213.3s  eta=466.7s  rows_so_far=14560
+  bucket 7/14 (len=24, n=50)  elapsed=1267.9s  eta=396.2s  rows_so_far=15360
+  bucket 8/14 (len=25, n=15)  elapsed=1281.7s  eta=374.6s  rows_so_far=15600
+  bucket 9/14 (len=27, n=15)  elapsed=1297.7s  eta=353.9s  rows_so_far=15840
+  bucket 10/14 (len=29, n=15)  elapsed=1314.3s  eta=333.5s  rows_so_far=16080
+  bucket 11/14 (len=31, n=15)  elapsed=1330.0s  eta=312.9s  rows_so_far=16320
+  bucket 12/14 (len=55, n=1)  elapsed=1331.7s  eta=311.7s  rows_so_far=16336
+  bucket 13/14 (len=56, n=2)  elapsed=1334.7s  eta=309.2s  rows_so_far=16368
+  bucket 14/14 (len=57, n=237)  elapsed=1798.9s  eta=0.0s  rows_so_far=20160
+wrote 20160 completion records to /home/claude/scg_real/data/completions.jsonl in 1798.9s

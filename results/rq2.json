@@ -1,0 +1,89 @@
+{
+  "n_samples": 2000,
+  "evaluation": "6-fold grouped cross-validation (grouped by prompt_id); tec_auroc/tec_mcc/tec_ece/tec_threshold_youden are computed from out-of-fold predictions only, never from a row the model that scored it was fit on",
+  "tec_feature_coefficients": {
+    "feat_mean_logprob_bits": 0.6272262801582057,
+    "feat_min_logprob_bits": -0.8676451225178045,
+    "feat_mean_top_margin": 0.9019537865281297,
+    "feat_min_k_prob_20": 0.6957578412303705,
+    "feat_H_char": -0.2617599020393741,
+    "feat_H_tok": 0.471243817697743,
+    "feat_n_tokens": -4.458194587563614,
+    "feat_rho_compression": 0.5115028608253128,
+    "feat_zlib_ratio": -1.493335806603756,
+    "feat_reference_ratio": 0.5391051077110178
+  },
+  "tec_feature_coefficients_note": "from one classifier refit on the full 2,000 row sample for reporting only; not used to produce tec_scores/tec_auroc/tec_mcc/tec_ece above",
+  "tec_auroc": 0.951754,
+  "tec_mcc": 0.804001608004824,
+  "tec_ece": 0.022007444860204867,
+  "tec_threshold_youden": 0.6539715805815302,
+  "baselines": {
+    "regex": {
+      "auroc": 0.7130000000000001,
+      "mcc": 0.5202384361958974,
+      "delong_vs_tec": {
+        "auc_a": 0.951754,
+        "auc_b": 0.7129999999999997,
+        "z": 26.10324837445813,
+        "p": 0.0,
+        "p_holm": 0.0
+      }
+    },
+    "detect_secrets": {
+      "auroc": 0.4895,
+      "mcc": -0.0610612193614982,
+      "delong_vs_tec": {
+        "auc_a": 0.951754,
+        "auc_b": 0.4894999999999999,
+        "z": 75.77810997077518,
+        "p": 0.0,
+        "p_holm": 0.0
+      }
+    },
+    "min_k_prob": {
+      "auroc": 0.30913100000000004,
+      "mcc": 0.15374844271921467,
+      "delong_vs_tec": {
+        "auc_a": 0.951754,
+        "auc_b": 0.309131,
+        "z": 48.064294084212236,
+        "p": 0.0,
+        "p_holm": 0.0
+      }
+    },
+    "zlib_ratio": {
+      "auroc": 0.425164,
+      "mcc": 0.18570855710817627,
+      "delong_vs_tec": {
+        "auc_a": 0.951754,
+        "auc_b": 0.425164,
+        "z": 36.46508022252314,
+        "p": 0.0,
+        "p_holm": 0.0
+      }
+    },
+    "token_fragmentation": {
+      "auroc": 0.8645349999999999,
+      "mcc": 0.742624617672677,
+      "delong_vs_tec": {
+        "auc_a": 0.951754,
+        "auc_b": 0.864535,
+        "z": 8.298752517178183,
+        "p": 0.0,
+        "p_holm": 0.0
+      }
+    },
+    "char_entropy": {
+      "auroc": 0.6632885,
+      "mcc": 0.5733020934384031,
+      "delong_vs_tec": {
+        "auc_a": 0.951754,
+        "auc_b": 0.6632885000000001,
+        "z": 19.855983394010394,
+        "p": 0.0,
+        "p_holm": 0.0
+      }
+    }
+  }
+}

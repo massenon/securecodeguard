@@ -1,0 +1,10 @@
+{
+  "tecb_auroc": 0.519868696945621,
+  "n_prompts": 960,
+  "latency": {
+    "regex_ms_mean": 0.005912285000135853,
+    "detect_secrets_ms_mean": 0.0524362099992004,
+    "tpv_ms_mean": 0.018562255002620986,
+    "n_timed": 200
+  }
+}

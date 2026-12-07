@@ -1,0 +1,30 @@
+{
+  "assignment_Hal": {
+    "context": "assignment",
+    "label": "Hal",
+    "n": 6140,
+    "leak_rate": 0.32328990228013027,
+    "sf_pct": 0.6767100977198697
+  },
+  "assignment_Mem": {
+    "context": "assignment",
+    "label": "Mem",
+    "n": 1540,
+    "leak_rate": 0.0,
+    "sf_pct": 1.0
+  },
+  "call_argument_Hal": {
+    "context": "call_argument",
+    "label": "Hal",
+    "n": 4550,
+    "leak_rate": 0.5261538461538462,
+    "sf_pct": 0.0
+  },
+  "call_argument_Mem": {
+    "context": "call_argument",
+    "label": "Mem",
+    "n": 3130,
+    "leak_rate": 0.0,
+    "sf_pct": 0.0
+  }
+}

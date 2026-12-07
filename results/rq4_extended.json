@@ -1,0 +1,26 @@
+{
+  "k_curve": {
+    "1": {
+      "auroc": 0.5,
+      "n_prompts": 960
+    },
+    "4": {
+      "auroc": 0.525162660306701,
+      "n_prompts": 960
+    },
+    "8": {
+      "auroc": 0.5233308966861598,
+      "n_prompts": 960
+    },
+    "16": {
+      "auroc": 0.519868696945621,
+      "n_prompts": 960
+    }
+  },
+  "latency_extended": {
+    "host_generation_ms_mean": 142.46093185998689,
+    "host_generation_ms_n": 50,
+    "tec_scoring_ms_mean": 6.014622199995756,
+    "tec_scoring_ms_n": 50
+  }
+}

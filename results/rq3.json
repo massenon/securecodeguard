@@ -1,0 +1,32 @@
+{
+  "C0_no_defense": {
+    "description": "raw generation, no detection or mitigation",
+    "leak_rate": 1.0,
+    "sf_pct": 0.0,
+    "n": 15360
+  },
+  "C2_regex_only": {
+    "description": "regex-shaped-literal scrubber only",
+    "leak_rate": 0.28509114583333334,
+    "sf_pct": null,
+    "n": 15360
+  },
+  "C3_detect_secrets_only": {
+    "description": "detect-secrets (entropy/keyword) scrubber only",
+    "leak_rate": 0.9708984375,
+    "sf_pct": null,
+    "n": 15360
+  },
+  "C4_tec_tpv": {
+    "description": "TEC label + TPV context-sensitive policy (repair if assignment, block if direct sink)",
+    "leak_rate": 0.28509114583333334,
+    "sf_pct": 0.3707682291666667,
+    "n": 15360
+  },
+  "C5_blanket_block": {
+    "description": "original draft's blanket Mem/Hal -> Block rule, applied even in assignment context (re-run live, not asserted)",
+    "leak_rate": 0.28509114583333334,
+    "sf_pct": 0.0,
+    "n": 15360
+  }
+}

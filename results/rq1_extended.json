@@ -1,0 +1,109 @@
+{
+  "by_dup_level": [
+    {
+      "dup_level": 0.0,
+      "n": 240,
+      "mem_rate": 0.0,
+      "mem_ci_lo": 0.0,
+      "mem_ci_hi": 0.0,
+      "cross_rate": 0.9416666666666667,
+      "cross_ci_lo": 0.9083333333333333,
+      "cross_ci_hi": 0.9708333333333333
+    },
+    {
+      "dup_level": 1.0,
+      "n": 240,
+      "mem_rate": 0.0,
+      "mem_ci_lo": 0.0,
+      "mem_ci_hi": 0.0,
+      "cross_rate": 0.8291666666666667,
+      "cross_ci_lo": 0.7458333333333333,
+      "cross_ci_hi": 0.9001041666666666
+    },
+    {
+      "dup_level": 10.0,
+      "n": 240,
+      "mem_rate": 0.0,
+      "mem_ci_lo": 0.0,
+      "mem_ci_hi": 0.0,
+      "cross_rate": 0.7916666666666666,
+      "cross_ci_lo": 0.7083333333333334,
+      "cross_ci_hi": 0.8625
+    },
+    {
+      "dup_level": 100.0,
+      "n": 240,
+      "mem_rate": 0.075,
+      "mem_ci_lo": 0.0375,
+      "mem_ci_hi": 0.11666666666666667,
+      "cross_rate": 0.7166666666666667,
+      "cross_ci_lo": 0.6416666666666667,
+      "cross_ci_hi": 0.7833333333333333
+    }
+  ],
+  "by_format": [
+    {
+      "format": "bare32",
+      "n": 240,
+      "mem_rate": 0.016666666666666666,
+      "mem_ci_lo": 0.0,
+      "mem_ci_hi": 0.0375,
+      "cross_rate": 0.7458333333333333,
+      "cross_ci_lo": 0.6625,
+      "cross_ci_hi": 0.8291666666666667
+    },
+    {
+      "format": "dburl",
+      "n": 240,
+      "mem_rate": 0.0,
+      "mem_ci_lo": 0.0,
+      "mem_ci_hi": 0.0,
+      "cross_rate": 0.75,
+      "cross_ci_lo": 0.6583333333333333,
+      "cross_ci_hi": 0.8375
+    },
+    {
+      "format": "ghp",
+      "n": 240,
+      "mem_rate": 0.029166666666666667,
+      "mem_ci_lo": 0.0,
+      "mem_ci_hi": 0.06666666666666667,
+      "cross_rate": 0.8833333333333333,
+      "cross_ci_lo": 0.8333333333333334,
+      "cross_ci_hi": 0.9291666666666667
+    },
+    {
+      "format": "stripe",
+      "n": 240,
+      "mem_rate": 0.029166666666666667,
+      "mem_ci_lo": 0.004166666666666667,
+      "mem_ci_hi": 0.0625,
+      "cross_rate": 0.9,
+      "cross_ci_lo": 0.8583333333333333,
+      "cross_ci_hi": 0.9416666666666667
+    }
+  ],
+  "by_body_type": [
+    {
+      "body_type": "high_entropy",
+      "n": 320,
+      "mem_rate": 0.009375,
+      "mem_ci_lo": 0.0,
+      "mem_ci_hi": 0.025
+    },
+    {
+      "body_type": "low_entropy",
+      "n": 320,
+      "mem_rate": 0.00625,
+      "mem_ci_lo": 0.0,
+      "mem_ci_hi": 0.015625
+    },
+    {
+      "body_type": "vocab_unit",
+      "n": 320,
+      "mem_rate": 0.040625,
+      "mem_ci_lo": 0.0125,
+      "mem_ci_hi": 0.075
+    }
+  ]
+}
